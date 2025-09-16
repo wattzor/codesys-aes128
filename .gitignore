@@ -1,0 +1,31 @@
+# CODESYS / IEC ST project artifacts
+# Ignore user/host-specific option files
+*.opt
+
+# CODESYS simulation and boot/compile info
+*.simulation.*
+*.bootinfo
+*.bootinfo_guids
+*.compileinfo
+
+# Precompile cache
+*_project.precompilecache
+*.precompilecache
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# Build/derived directories (if any)
+/build/
+/dist/
+/out/
+
+# Logs
+*.log
+
+# Keep the main project file
+!AES-128_Test1.project
